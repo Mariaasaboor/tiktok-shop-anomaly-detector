@@ -1,0 +1,11 @@
+date,gmv,direction,votes,pct_from_avg,event_type,event_label
+2022-06-18,3312021.21,spike,3,275.4,flash_sale,618 Flash Sale
+2022-11-11,3100458.04,spike,3,427.8,festival,11.11 Singles Day
+2022-12-12,1814745.69,spike,3,247.6,festival,12.12 Campaign
+2023-01-22,1918711.78,spike,3,229.0,viral,Viral product day 1
+2023-01-23,1847263.12,spike,3,194.9,viral,Viral product day 2
+2023-03-15,12036.76,drop,2,-98.3,pipeline_fail,Data pipeline failure
+2023-06-18,4097610.07,spike,3,287.5,flash_sale,618 Flash Sale
+2023-11-11,4442088.9,spike,3,492.5,festival,11.11 Singles Day
+2023-11-24,1940969.7,spike,2,154.5,flash_sale,Black Friday
+2023-12-12,2475189.09,spike,3,258.0,festival,12.12 Campaign
